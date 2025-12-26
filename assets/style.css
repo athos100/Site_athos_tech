@@ -1,0 +1,188 @@
+/* Criando classes estilo framework*/
+
+.flex{
+    display: flex;
+}
+.justify-center{
+    justify-content: center;
+}
+.justify-between{
+    justify-content: space-between;
+}
+.justify-end{
+    justify-content: flex-end;
+}
+.justify-start{
+    justify-content: flex-start;
+}
+.align-center{
+    align-items: center;
+}
+.flex-column{
+    flex-direction: column;
+}
+.flex-row{
+    flex-direction: row;
+}
+.justify-around{
+    justify-content: space-around;
+}
+*{
+    font-family:'Science Gothic', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height:auto;
+    
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: #0f172a;
+}
+.contener{
+    width: 100%;
+    height: 100%;
+}
+
+.logo img{
+    height: 100px;
+}
+.carrinho img{
+    height: 50px;
+}
+.carrinho button{
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+.carrinho{
+    margin-left: 18%;
+}
+.titulo{
+    color: rgb(103, 92, 92);
+    font-size: 20px;
+    margin-left: 50px;
+}
+.search {
+    position: relative;
+    margin-right: 40px;
+    width: 100%;
+    max-width: 200px;
+
+}
+
+.search input {
+    padding: 10px 200px 10px 100px;
+    line-height: normal;
+    border-radius: 20px;
+    border: none;
+    background-color: #fffefe;
+    font-size: 15px;
+    transition: 0.9s ease;
+
+}
+
+.search input:focus {
+    box-shadow: 0 0 0 2px #00000080;
+}
+
+.icone {
+    transform: translateY(1%) translateX(200%);
+    font-size: 15px;
+    background-color: #345c83;
+    border: none;
+    padding: 10px 10px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: 0.9s ease;
+}
+.login-btn:hover {
+    background: #aed1f5;
+}
+
+.guia1{
+    background-color: #c1daf3;
+    width: 100%;
+    height: 50%;
+    gap: 50px;
+}
+
+.login{
+    margin-left: 8%;
+}
+.login-btn{
+    background-color: #8ec0f2;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.9s ease;
+}
+.login-btn:hover {
+    background: #aed1f5;
+}
+
+.cadastro-btn{
+    background-color: #17599b;
+    color: #c0bdbd;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.9s ease;
+}
+.cadastro-btn:hover {
+    background: #4287d6;
+}
+.guia2 ul{
+    background-color: #8ec0f2;
+    width: 100%;
+    height: auto;
+}
+.itens-logo{
+    list-style: none;
+    font-size: 30px;
+    font-weight: bold;
+}
+.menu-btn {
+    background-color: #8ec0f2;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.9s ease;
+}
+
+.menu-btn:hover {
+    background: #aed1f5;
+}
+.banner img{
+    width: 40%;
+    height: auto;
+}
+.banner-text{
+    color: #ffffff;
+    font-size: 25px;
+    width: 40%;
+    line-height: 1.5;
+    text-align: center;
+}
+#mais{
+    margin-top: 50px;
+    padding: 20px 0;
+}
+.icone_ja{
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #ffffff;
+}
