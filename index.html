@@ -22,7 +22,7 @@
                     <input type="text" placeholder="Pesquisar produtos...">
                 </div>
                 <div class="icone">
-                    <button class="icone_ja">Pesquisar</button>
+                    <button id="pesquisar">Pesquisar</button>
                 </div>
                 <div class="carrinho">
                     <button><img src="imagens/carrinho.png" alt="carrinho"></button>
@@ -55,15 +55,53 @@
         <section class="banner flex justify-around align-center">
             <div class="banner-text">
                 <h2>Bem-vindo à Athos_Tech!</h2>
-                <p>Sua loja online de tecnologia e eletrônicos.<br> Faça parte da nossa história e venha ver os<br> produtos mais novos e inovadores!</p>
+                <p>Sua loja online de tecnologia e eletrônicos.<br> Faça parte da nossa história e venha ver os<br>
+                    produtos mais novos e inovadores!</p>
                 <div class="bnt-mais-info">
-                <button class="login-btn" id="mais">Saiba Mais</button>
+                    <button class="login-btn" id="mais">Saiba Mais</button>
                 </div>
             </div>
             <img src="./imagens/Nerd-amico.png" class="Banner" alt="Banner">
         </section>
+        <section>
+            <h2 class="titulo-tabela flex justify-center ">Produtos em Destaque</h2>
+            <div class="informacao flex justify-center align-center">
+                <input type="text" id="nomeProduto"  placeholder="Nome do Produto">
+                <input type="text" id="precoProduto"  placeholder="Preço do Produto">
+                <input type="text" id="quantidadeProduto" placeholder="Quantidade do Produto">
+                <button id="adicionarProduto">Adicionar</button>
+            </div>
+            <table id="tabelaprodutos" border="1" width="100%" class="tabela-produtos">
+                <thead>
+                    <tr class="l_produtos">
+                        <th>Produto</th>
+                        <th>Quantidade</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody class="corpo_tabela">
+                    <tr>
+
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <div class="produtos">
+                
+            </div>
+        </section>
     </main>
-    <script src="./assets/script.js"></script>
+    <script src="./script.js"></script>
 </body>
+<footer class="rodape">
+    <div class="rodape-conteudo">
+        <p>© 2025 Athos_Tech. Todos os direitos reservados.</p>
+        <p>
+            Desenvolvido por <strong>Athos Melo</strong>
+        </p>
+    </div>
+</footer>
+
 
 </html>

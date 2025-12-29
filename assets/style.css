@@ -178,11 +178,84 @@ body{
 }
 #mais{
     margin-top: 50px;
-    padding: 20px 0;
 }
-.icone_ja{
+#pesquisar{
     background: transparent;
     border: none;
     cursor: pointer;
     color: #ffffff;
 }
+.tabela-produtos{
+    width: 60%;
+    margin: auto;
+    margin-top: 50px;
+    border-collapse: collapse;
+    border-color: whitesmoke;
+}
+.titulo-tabela{
+    color: #dcd6d6;
+    font-size: 20px;
+    padding: 10px;
+}
+.l_produtos{
+    color: #b9ef24;
+    text-align: center;
+    padding: 10px;
+}
+.corpo_tabela{
+    text-align: center;
+    color: #ffffff;
+}
+
+.rodape {
+    background-color: #12263a;
+    color: #ffffff;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.rodape-conteudo {
+    text-align: center;
+    font-size: 14px;
+}
+
+.rodape-conteudo p {
+    margin: 5px 0;
+}
+#adicionarProduto{
+    margin-left: 10px;
+    padding: 5px 10px;
+    background-color: #17599b;
+    color: #c0bdbd;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.9s ease;
+}
+#nomeProduto, #precoProduto, #quantidadeProduto{
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 200px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+
