@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,68 +8,112 @@
 </head>
 
 <body>
+
+    <div id="overlay"></div>
+
+    <aside id="menuLateral">
+        <div class="menu-header">
+            <span>Olá, Athos</span>
+            <button id="fecharMenu">✕</button>
+        </div>
+
+        <h3>Destaques</h3>
+        <ul>
+            <li>Mais Vendidos</li>
+            <li>Novidades na Athos_tech</li>
+            <li>Produtos em alta</li>
+        </ul>
+
+        <h3>Conteúdo digital e dispositivos</h3>
+        <ul>
+            <li>Athos_tech Fire TV</li>
+            <li>Athos_tech Music</li>
+            <li>Athos_tech Video</li>
+            <li>Aplicativos Athos_tech</li>
+            <li>Kindle e eBooks</li>
+            <li>Echo e Alexa</li>
+            <li>Audiolivros Audible</li>
+        </ul>
+    </aside>
+
     <header>
         <div class="contener">
             <div class="guia1 flex align-center">
+
+                <div class="icone">
+                    <button id="abrirMenu">☰</button>
+                </div>
+
                 <div class="logo">
                     <img src="imagens/logo1.png" alt="Logo">
                 </div>
+
                 <div class="titulo">
                     <h5>Olá seja bem-vindo<br> a nossa loja</h5>
                 </div>
+
                 <div class="search">
                     <input type="text" placeholder="Pesquisar produtos...">
                 </div>
+
                 <div class="icone">
                     <button id="pesquisar">Pesquisar</button>
                 </div>
+
                 <div class="carrinho">
-                    <button><img src="imagens/carrinho.png" alt="carrinho"></button>
+                    <button>
+                        <img src="imagens/carrinho.png" alt="carrinho">
+                    </button>
                 </div>
+
                 <div class="login">
                     <button class="login-btn">Login</button>
                 </div>
+
                 <div class="cadastro">
                     <button class="cadastro-btn">Cadastro</button>
                 </div>
 
             </div>
+
             <div class="guia2">
                 <ul class="itens-logo flex justify-around align-center">
-                    <li>
-                        <button class="menu-btn">Ofertas do dia</button>
-                    </li>
-                    <li>
-                        <button class="menu-btn">Lançamentos no site</button>
-                    </li>
-                    <li>
-                        <button class="menu-btn">Ajuda</button>
-                    </li>
-                    <li>
-                        <button class="menu-btn">Deixe seu feedback</button>
-                    </li>
+                    <li><button class="menu-btn">Ofertas do dia</button></li>
+                    <li><button class="menu-btn">Lançamentos no site</button></li>
+                    <li><button class="menu-btn">Ajuda</button></li>
+                    <li><button class="menu-btn">Deixe seu feedback</button></li>
+                </ul>
             </div>
+        </div>
     </header>
+
+    
     <main>
         <section class="banner flex justify-around align-center">
             <div class="banner-text">
                 <h2>Bem-vindo à Athos_Tech!</h2>
-                <p>Sua loja online de tecnologia e eletrônicos.<br> Faça parte da nossa história e venha ver os<br>
-                    produtos mais novos e inovadores!</p>
+                <p>
+                    Sua loja online de tecnologia e eletrônicos.<br>
+                    Faça parte da nossa história e venha ver os<br>
+                    produtos mais novos e inovadores!
+                </p>
                 <div class="bnt-mais-info">
                     <button class="login-btn" id="mais">Saiba Mais</button>
                 </div>
             </div>
             <img src="./imagens/Nerd-amico.png" class="Banner" alt="Banner">
         </section>
+
         <section>
-            <h2 class="titulo-tabela flex justify-center ">Produtos em Destaque</h2>
+            <h2 class="titulo-tabela flex justify-center">Produtos em Destaque</h2>
+
             <div class="informacao flex justify-center align-center">
-                <input type="text" id="nomeProduto"  placeholder="Nome do Produto">
-                <input type="text" id="precoProduto"  placeholder="Preço do Produto">
+                <input type="text" id="nomeProduto" placeholder="Nome do Produto">
+                <input type="text" id="precoProduto" placeholder="Preço do Produto">
                 <input type="text" id="quantidadeProduto" placeholder="Quantidade do Produto">
                 <button id="adicionarProduto">Adicionar</button>
             </div>
+
             <table id="tabelaprodutos" border="1" width="100%" class="tabela-produtos">
                 <thead>
                     <tr class="l_produtos">
@@ -79,29 +122,22 @@
                         <th>Preço</th>
                     </tr>
                 </thead>
-                <tbody class="corpo_tabela">
-                    <tr>
-
-                    </tr>
-                </tbody>
+                <tbody class="corpo_tabela"></tbody>
             </table>
         </section>
+
         <section>
-            <div class="produtos">
-                
-            </div>
+            <div class="produtos"></div>
         </section>
     </main>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <p>© 2025 Athos_Tech. Todos os direitos reservados.</p>
+            <p>Desenvolvido por <strong>Athos Melo</strong></p>
+        </div>
+    </footer>
+
     <script src="./script.js"></script>
 </body>
-<footer class="rodape">
-    <div class="rodape-conteudo">
-        <p>© 2025 Athos_Tech. Todos os direitos reservados.</p>
-        <p>
-            Desenvolvido por <strong>Athos Melo</strong>
-        </p>
-    </div>
-</footer>
-
-
 </html>
